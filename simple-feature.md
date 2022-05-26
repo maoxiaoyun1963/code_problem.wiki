@@ -3,11 +3,15 @@
 ## `shift()`函数
 
 **输入**
-1. X: 长度为N的一个list of float。N必须大于0，且输入的list里不允许有NaN。 
-1. shift_win: 大于0的整数
+```
+    X: 长度为N的一个list of float。N必须大于0，且输入的list里不允许有NaN
+    shift_win: 大于0的整数
+```
 
 **输出**
-1. 长度为N的一个list of float。
+```
+    长度为N的一个list of float。
+```
 
 **定义**
 
@@ -23,10 +27,14 @@
 ## `simple_feature()`函数
 
 **输入**
-1. X: 长度为N的一个list of float。N必须大于0，且输入的list里不允许有NaN。 
+```
+    X: 长度为N的一个list of float。N必须大于0，且输入的list里不允许有NaN。 
+```
 
 **输出**
-1. 长度为N的一个list of float。
+```
+    长度为N的一个list of float。
+```
 
 **定义**
 
