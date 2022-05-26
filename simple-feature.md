@@ -1,3 +1,6 @@
+
+![1653546490015](https://user-images.githubusercontent.com/88368643/170430436-4afbd037-b95f-46b8-a5d4-277824e23b7c.jpg)
+
 # 请用Python实现`shift()`和`simple_feature()`两个函数
 
 ## `shift()`函数
