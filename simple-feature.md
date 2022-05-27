@@ -43,7 +43,17 @@
 
 请实现以下公式
 
-`(((shift(X=X, shift_win=30) - shift(X=X, shift_win=15)) - (shift(X=X, shift_win=15) - price_list)) < -1e-13) ? 1 : (shift(X=X, shift_win=1) - X)`
+`(((shift(X=X, shift_win=30) - shift(X=X, shift_win=15)) - (shift(X=X, shift_win=15) - X)) < -1e-13) ? 1 : (shift(X=X, shift_win=1) - X)`
+
+**公式说明**
+
+    当list和单独一个数做运算时，代表用list里每个元素和单独的数做运算。例如: [1,-1,0,10] > 0.0 应该反回[True,False,False,True]
+
+    当list和另一个list做运算时，代表用list里每个元素和另外list里相对应位置的元素做运算。例如: [1,2,3,4] + [0,1,0,1] 应该反回[1,3,3,5]
+
+    ? 为标准的条件运算符，( 判断条件 ? 如果判断为True返回的结果 : 如果判断为False返回的结果 )。例如: [1,2,3] >= 2 ? 1 : -1 应该返回[-1,1,1] 
+
+
 
 
 ## 要求
