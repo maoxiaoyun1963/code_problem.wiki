@@ -7,7 +7,7 @@
 
 **输入**
 ```
-    X: 长度为N的一个list of float。N必须大于0，且输入的list里不允许有NaN
+    X: 长度为N的一个list of float。N必须大于0，且X内不允许有NaN
     shift_win: 大于0的整数
 ```
 
@@ -31,7 +31,7 @@
 
 **输入**
 ```
-    X: 长度为N的一个list of float。N必须大于0，且输入的list里不允许有NaN。 
+    X: 长度为N的一个list of float。N必须大于0，且X内不允许有NaN 
 ```
 
 **输出**
